@@ -17,17 +17,17 @@
     <title>Document</title>
 </head>
 
-<body dir="rtl">
+<body dir="ltr">
     <header id="header">
-        <h1>مروى أوشريف</h1>
+        <h1 id="header-h1"></h1>
         <button class="menu-btn" onclick="toggleMenu()">
             <i class="fa-solid fa-bars"></i>
         </button>
         <ul id="nav">
-            <li><a class="Home" href="#Home">رئيسية</a></li>
-            <li><a class="projet" href="#projet">أعمال</a></li>
-            <li><a class="why-us" href="#why-us">لماذا تختاريننا </a></li>
-            <li><a class="contact" href="#contact">التواصل</a></li>
+            <li><a class="Home" href="#Home"></a></li>
+            <li><a class="projet" href="#projet"></a></li>
+            <li><a class="why-us" href="#why-us"></a></li>
+            <li><a class="contact" href="#contact"></a></li>
         </ul>
     </header>
     <section id="Home">
@@ -37,17 +37,16 @@
             <img class="imgslider" src="img/Image (6).jpeg">
         </div>
         <div class="text-home">
-            <h1>مرحبا بكم عند مروى أوشريف</h1>
-            <h2>أقدّم لكم الحلويات بجودة عالية ولمسة احترافية، مع اهتمام <br> بأدق التفاصيل لتلبية مختلف المناسبات
-                والاحتفالات.</h2>
-            <button onclick="openwatssape()">تواصل معنا</button>
+            <h1></h1>
+            <h2></h2>
+            <button onclick="openwatssape()"></button>
         </div>
     </section>
     <section dir="ltr" id="projet">
         <button onclick="next()" class="ltr"> > </button>
         <button onclick="prev()" class="rtl">
             < </button>
-                <h1 style="font-size: 45px;">معرض الأطباق :</h1>
+                <h1 style="font-size: 45px;"></h1>
                 <div class="imgs">
                     <img src="img/Image (1).jpeg" alt="">
                     <img src="img/Image (2).jpeg" alt="">
@@ -69,71 +68,71 @@
                 </div>
     </section>
     <section id="why-us">
-        <h1>لماذا تختاريننا ؟</h1>
-
+        <h1></h1>
         <div class="cards">
-            <div class="card">
-                <i class="fa-solid fa-user-chef"></i>
-                <span>شيف محترف</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-award"></i>
-                <span>دبلوم في الطبخ والحلويات</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-leaf"></i>
-                <span>مكونات طازجة</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-star"></i>
-                <span>جودة عالية</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-utensils"></i>
-                <span>تقديم راقٍ</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-clock"></i>
-                <span>التزام بالمواعيد</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-calendar-check"></i>
-                <span>لجميع المناسبات</span>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-heart"></i>
-                <span>اهتمام بالتفاصيل</span>
-            </div>
-
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
         </div>
     </section>
     <section id="contact">
         <h1>لتواصل أو الاستفسار :</h1>
         <div class="contact-div">
-            <h2><i class="fa-brands fa-whatsapp"></i> واتساب :
+            <h2><i class="fa-brands fa-whatsapp"></i> <span></span> :
                 <a target="_blank" href="https://wa.me/777338446">07.77.33.84.46</a>
             </h2>
             <h2>
                 <i class="fa-brands fa-instagram"></i>
-                إنستغرام :
+                <span></span> :
                 <a target="_blank"
                     href="https://www.instagram.com/patisseries_marwa?igsh=NWprbWVibmtiMHhy">patisseries_marwa@</a>
             </h2>
 
             <h2>
                 <i class="fa-brands fa-facebook"></i>
-                فيسبوك :
+                <span></span> :
                 <a target="_blank" href="https://www.facebook.com/share/14iYDhFdfoZ/">Ouchrif Marwa@</a>
             </h2>
         </div>
     </section>
+    <footer>
+        <h2></h2>
+        <p class="p"></p>
+
+        <div class="footer-links">
+            <a href="#Home"></a>
+            <a href="#projet"></a>
+            <a href="#why-us"></a>
+            <a href="#contact"></a>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://wa.me/777338446"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/patisseries_marwa?igsh=NWprbWVibmtiMHhy"><i
+                    class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/14iYDhFdfoZ/"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+
+        <p class="copyright">
+            
+        </p>
+        <div class="lang-switch">
+            <button onclick="changelange(this.id)" href="#" class="" id="ara">
+                <img src="https://flagcdn.com/w40/ma.png" alt="Morocco">
+                العربية
+            </button>
+
+            <button onclick="changelange(this.id)" class="langeactive" href="#" id="fra">
+                <img src="https://flagcdn.com/w40/fr.png" alt="France">
+                Français
+            </button>
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 
