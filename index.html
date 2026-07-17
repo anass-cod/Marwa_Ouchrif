@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XX2Y6HTWJ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-XX2Y6HTWJ8');
+    </script>
+    <title>Document</title>
+</head>
+
+<body dir="rtl">
+    <header id="header">
+        <h1>مروى أوشريف</h1>
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul id="nav">
+            <li><a class="Home" href="#Home">رئيسية</a></li>
+            <li><a class="projet" href="#projet">أعمال</a></li>
+            <li><a class="why-us" href="#why-us">لماذا تختاريننا </a></li>
+            <li><a class="contact" href="#contact">التواصل</a></li>
+        </ul>
+    </header>
+    <section id="Home">
+        <div class="slider">
+            <img class="imgslider" src="img/chef.jpeg">
+            <img class="imgslider" src="img/Image (14).jpeg">
+            <img class="imgslider" src="img/Image (6).jpeg">
+        </div>
+        <div class="text-home">
+            <h1>مرحبا بكم عند مروى أوشريف</h1>
+            <h2>أقدّم لكم الحلويات بجودة عالية ولمسة احترافية، مع اهتمام <br> بأدق التفاصيل لتلبية مختلف المناسبات
+                والاحتفالات.</h2>
+            <button onclick="openwatssape()">تواصل معنا</button>
+        </div>
+    </section>
+    <section dir="ltr" id="projet">
+        <button onclick="next()" class="ltr"> > </button>
+        <button onclick="prev()" class="rtl">
+            < </button>
+                <h1 style="font-size: 45px;">معرض الأطباق :</h1>
+                <div class="imgs">
+                    <img src="img/Image (1).jpeg" alt="">
+                    <img src="img/Image (2).jpeg" alt="">
+                    <img src="img/Image (3).jpeg" alt="">
+                    <img src="img/Image (4).jpeg" alt="">
+                    <img src="img/Image (5).jpeg" alt="">
+                    <img src="img/Image (6).jpeg" alt="">
+                    <img src="img/Image (7).jpeg" alt="">
+                    <img src="img/Image (8).jpeg" alt="">
+                    <img src="img/Image (9).jpeg" alt="">
+                    <img src="img/Image (10).jpeg" alt="">
+                    <img src="img/Image (11).jpeg" alt="">
+                    <img src="img/Image (12).jpeg" alt="">
+                    <img src="img/Image (14).jpeg" alt="">
+                    <img src="img/Image (15).jpeg" alt="">
+                    <img src="img/Image (16).jpeg" alt="">
+                    <img src="img/Image (17).jpeg" alt="">
+                    <img src="img/Image (18).jpeg" alt="">
+                </div>
+    </section>
+    <section id="why-us">
+        <h1>لماذا تختاريننا ؟</h1>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-user-chef"></i>
+                <span>شيف محترف</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-award"></i>
+                <span>دبلوم في الطبخ والحلويات</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-leaf"></i>
+                <span>مكونات طازجة</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-star"></i>
+                <span>جودة عالية</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <span>تقديم راقٍ</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-clock"></i>
+                <span>التزام بالمواعيد</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>لجميع المناسبات</span>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-heart"></i>
+                <span>اهتمام بالتفاصيل</span>
+            </div>
+
+        </div>
+    </section>
+    <section id="contact">
+        <h1>لتواصل أو الاستفسار :</h1>
+        <div class="contact-div">
+            <h2><i class="fa-brands fa-whatsapp"></i> واتساب :
+                <a target="_blank" href="https://wa.me/777338446">07.77.33.84.46</a>
+            </h2>
+            <h2>
+                <i class="fa-brands fa-instagram"></i>
+                إنستغرام :
+                <a target="_blank"
+                    href="https://www.instagram.com/patisseries_marwa?igsh=NWprbWVibmtiMHhy">patisseries_marwa@</a>
+            </h2>
+
+            <h2>
+                <i class="fa-brands fa-facebook"></i>
+                فيسبوك :
+                <a target="_blank" href="https://www.facebook.com/share/14iYDhFdfoZ/">Ouchrif Marwa@</a>
+            </h2>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
