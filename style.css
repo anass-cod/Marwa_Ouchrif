@@ -514,6 +514,7 @@ footer p {
 .lang-switch button {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     padding: 8px 14px;
     background: #fff;
@@ -541,42 +542,6 @@ footer p {
 
 /* Responsive */
 
-@media (max-width:768px) {
-
-    footer {
-        padding: 45px 15px 25px;
-    }
-
-    footer h2 {
-        font-size: 28px;
-    }
-
-    footer p {
-        font-size: 16px;
-    }
-
-    .footer-links {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    .footer-links a {
-        font-size: 17px;
-    }
-
-    .footer-social {
-        gap: 18px;
-    }
-
-    .footer-social a {
-        width: 48px;
-        height: 48px;
-    }
-
-    .footer-social i {
-        font-size: 24px;
-    }
-}
 
 /* Tablet */
 /* ===========================
@@ -822,13 +787,52 @@ footer p {
 
     }
 
+    footer {
+        padding: 45px 15px 25px;
+    }
+
+    footer h2 {
+        font-size: 28px;
+    }
+
+    footer p {
+        font-size: 16px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footer-links a {
+        font-size: 17px;
+    }
+
+    .footer-social {
+        gap: 18px;
+    }
+
+    .footer-social a {
+        width: 48px;
+        height: 48px;
+    }
+
+    .footer-social i {
+        font-size: 24px;
+    }
 }
 
 
 /* ================= Small Phones ================= */
 
 @media (max-width:480px) {
-
+    .lang-switch{
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    .lang-switch button {
+        width: 60%;
+    }
     header ul li a {
         font-size: 16px;
     }
